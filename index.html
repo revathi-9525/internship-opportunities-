@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Internship Opportunities</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+min-height: 100vh;
+margin: 0;
+background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+font-family: 'Segoe UI', 'Roboto', Arial, sans-serif;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 40px 0;
+}
+.container {
+width: 95vw;
+max-width: 1200px;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 2rem;
+}
+.card {
+background: #fff;
+border-radius: 1.5rem;
+box-shadow: 0 8px 32px rgba(60, 60, 100, 0.13);
+padding: 2rem 1.5rem 1.5rem 1.5rem;
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+transition: transform 0.18s, box-shadow 0.18s;
+position: relative;
+overflow: hidden;
+min-height: 400px;
+}
+.card:hover {
+transform: translateY(-8px) scale(1.03);
+box-shadow: 0 16px 36px rgba(63,81,181,0.18);
+}
+.badge {
+position: absolute;
+top: 1.2rem;
+right: 1.5rem;
+background: linear-gradient(90deg, #3f51b5 0%, #5a55ae 100%);
+color: #fff;
+font-size: 0.95rem;
+font-weight: 600;
+padding: 0.4rem 1.1rem;
+border-radius: 2rem;
+letter-spacing: 0.5px;
+box-shadow: 0 2px 8px rgba(63,81,181,0.08);
+}
+.card-title {
+font-size: 1.45rem;
+font-weight: 700;
+color: #3f51b5;
+margin-bottom: 0.5rem;
+margin-top: 0.5rem;
+letter-spacing: 0.5px;
+}
+.company {
+font-size: 1.05rem;
+font-weight: 500;
+color: #ff9800;
+margin-bottom: 1rem;
+letter-spacing: 0.5px;
+}
+.details {
+font-size: 1rem;
+color: #444;
+margin-bottom: 1.2rem;
+line-height: 1.6;
+}
+.perks {
+background: #f1f5fb;
+border-radius: 0.8rem;
+padding: 0.7rem 1rem;
+margin-bottom: 1.2rem;
+font-size: 0.98rem;
+color: #333;
+width: 100%;
+line-height: 1.5;
+}
+.card-buttons {
+margin-top: auto;
+width: 100%;
+display: flex;
+gap: 1rem;
+justify-content: flex-end;
+}
+.btn {
+padding: 0.7rem 1.8rem;
+border: none;
+border-radius: 2rem;
+font-size: 1rem;
+font-weight: 600;
+background: linear-gradient(90deg, #3f51b5 0%, #5a55ae 100%);
+color: #fff;
+box-shadow: 0 2px 8px rgba(63,81,181,0.10);
+cursor: pointer;
+transition: transform 0.18s, box-shadow 0.18s, background 0.18s;
+text-decoration: none;
+outline: none;
+letter-spacing: 0.5px;
+display: inline-block;
+}
+.btn.secondary {
+background: linear-gradient(90deg,#ff9800 0%,#ffb74d 100%);
+color: #fff;
+}
+.btn:hover, .btn:focus {
+transform: translateY(-2px) scale(1.05);
+box-shadow: 0 6px 18px rgba(63,81,181,0.16);
+filter: brightness(1.08);
+}
+@media (max-width: 900px) {
+.container {
+grid-template-columns: 1fr 1fr;
+}
+}
+@media (max-width: 600px) {
+.container {
+grid-template-columns: 1fr;
+gap: 1.3rem;
+}
+body {
+padding: 10px 0;
+}
+.card {
+min-height: unset;
+padding: 1.2rem 0.7rem 1rem 0.7rem;
+}
+}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="card">
+<div class="badge">Remote</div>
+<div class="card-title">Web Development Intern</div>
+<div class="company">TechNova Solutions</div>
+<div class="details">
+<strong>Duration:</strong> 3 Months<br>
+<strong>Stipend:</strong> ₹10,000/month<br>
+<strong>Start Date:</strong> July 2025<br>
+<strong>Eligibility:</strong> B.Tech/BCA/MCA students<br>
+</div>
+<div class="perks">
+<strong>Perks:</strong> Certificate, LOR, Flexible Hours, Real Projects
+</div>
+<div class="card-buttons">
+<a href="https://example.com/apply1" class="btn" target="_blank">Apply Now</a>
+<a href="https://example.com/details1" class="btn secondary" target="_blank">Learn
+More</a>
+</div>
+</div>
+<div class="card">
+<div class="badge" style="background:linear-gradient(90deg,#ff9800 0%,#ffb74d
+100%);">Hybrid</div>
+<div class="card-title">Data Science Intern</div>
+<div class="company">Insight Analytics</div>
+<div class="details">
+<strong>Duration:</strong> 6 Months<br>
+<strong>Stipend:</strong> ₹15,000/month<br>
+<strong>Start Date:</strong> August 2025<br>
+<strong>Eligibility:</strong> Final Year Students<br>
+</div>
+<div class="perks">
+<strong>Perks:</strong> Certificate, PPO, Mentorship, Hackathons
+</div>
+<div class="card-buttons">
+<a href="https://example.com/apply2" class="btn" target="_blank">Apply Now</a>
+<a href="https://example.com/details2" class="btn secondary" target="_blank">Learn
+More</a>
+</div>
+</div>
+<div class="card">
+<div class="badge" style="background:linear-gradient(90deg,#43cea2 0%,#185a9d
+100%);">Onsite</div>
+<div class="card-title">UI/UX Design Intern</div>
+<div class="company">PixelCraft Studio</div>
+<div class="details">
+<strong>Duration:</strong> 2 Months<br>
+<strong>Stipend:</strong> ₹8,000/month<br>
+<strong>Start Date:</strong> July 2025<br>
+<strong>Eligibility:</strong> Design/Arts Students<br>
+</div>
+<div class="perks">
+<strong>Perks:</strong> Certificate, Portfolio Review, Free Snacks
+</div>
+<div class="card-buttons">
+<a href="https://example.com/apply3" class="btn" target="_blank">Apply Now</a>
+<a href="https://example.com/details3" class="btn secondary" target="_blank">Learn
+More</a>
+</div>
+</div>
+<div class="card">
+<div class="badge" style="background:linear-gradient(90deg,#e96443 0%,#904e95
+100%);">Remote</div>
+<div class="card-title">Digital Marketing Intern</div>
+<div class="company">Brandify Media</div>
+<div class="details">
+<strong>Duration:</strong> 4 Months<br>
+<strong>Stipend:</strong> ₹7,000/month<br>
+<strong>Start Date:</strong> September 2025<br>
+<strong>Eligibility:</strong> Any Graduate<br>
+</div>
+<div class="perks">
+<strong>Perks:</strong> Certificate, LOR, Performance Bonus, Flexible Timing
+</div>
+<div class="card-buttons">
+<a href="https://example.com/apply4" class="btn" target="_blank">Apply Now</a>
+<a href="https://example.com/details4" class="btn secondary" target="_blank">Learn
+More</a>
+</div>
+</div>
+</div>
+</body>
+</html>
